@@ -1,0 +1,59 @@
+# === Dataset ===
+# ~1.2 GB of chest X-ray images — download with python download_dataset.py
+data/
+
+# === Trained models ===
+# .keras files are 20-60 MB each; too big for git
+models/
+
+# === TensorBoard logs ===
+results/logs/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.so
+
+# === Virtual environments ===
+venv*/
+.venv/
+env/
+ENV/
+
+# === Kaggle credentials (NEVER commit these) ===
+kaggle.json
+.kaggle/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb
+
+# === IDE / OS ===
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Misc ===
+*.log
+*.tmp
+*.bak
+.env

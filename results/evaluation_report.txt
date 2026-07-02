@@ -1,0 +1,22 @@
+=== Classification Report ===
+              precision    recall  f1-score   support
+
+      NORMAL     0.9645    0.8120    0.8817       234
+   PNEUMONIA     0.8970    0.9821    0.9376       390
+
+    accuracy                         0.9183       624
+   macro avg     0.9307    0.8970    0.9096       624
+weighted avg     0.9223    0.9183    0.9166       624
+
+=== Summary Metrics ===
+accuracy: 0.9182692307692307
+auc_roc: 0.9757396449704142
+average_precision: 0.984811928699016
+f1: 0.9375764993880049
+sensitivity_recall: 0.982051282051282
+specificity: 0.811965811965812
+precision: 0.8969555035128806
+tn: 190
+fp: 44
+fn: 7
+tp: 383

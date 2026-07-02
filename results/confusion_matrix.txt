@@ -1,0 +1,6 @@
+Confusion Matrix
+                  Pred NORMAL   Pred PNEUMONIA
+True NORMAL       190           44
+True PNEUMONIA    7             383
+
+TN=190  FP=44  FN=7  TP=383
